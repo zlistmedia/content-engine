@@ -1,0 +1,218 @@
+<style>.c-section:has(.zbl),.c-row:has(.zbl),.c-column:has(.zbl){padding:0!important;margin:0!important;max-width:none!important}
+@font-face{font-family:'ClashDisplay';src:url('https://assets.cdn.filesafe.space/YohTKZoMltZ1hb0a3TBT/media/68904c4671c40f3fe3e70960.woff2') format('woff2');font-weight:600 700;font-display:swap}
+@font-face{font-family:'Archivo';src:url('https://assets.cdn.filesafe.space/YohTKZoMltZ1hb0a3TBT/media/68904c625c0d73e5dd614962.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Silkscreen';src:url('https://fonts.gstatic.com/s/silkscreen/v6/m8JXjfVPf62XiF7kO-i9YLNlaw.woff2') format('woff2');font-weight:400;font-display:swap}
+.zbl{--n:#090446;--y:#FFFD98;--l:#CB9CF2;--o:#F1F1F1;background:#fff;color:var(--n);font-family:'Archivo',Arial,sans-serif;font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.zbl *{box-sizing:border-box;margin:0;padding:0}
+.zbl .w{max-width:1200px;margin:0 auto;padding:0 24px}
+.zbl section{padding:96px 0;border-top:4px solid var(--n)}
+.zbl section.hero{border-top:0;padding:110px 0 96px}
+.zbl h1,.zbl h2,.zbl h3{font-family:'ClashDisplay','Archivo',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.01em}
+.zbl h1{font-size:clamp(54px,8.4vw,120px);line-height:.9}
+.zbl h2{font-size:clamp(40px,5.4vw,76px);line-height:.94}
+.zbl h3{font-size:26px;line-height:1}
+.zbl .px{font-family:'Silkscreen',monospace;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.zbl mark{background:var(--y);color:var(--n);padding:0 .12em;box-shadow:.08em .08em 0 var(--n)}
+.zbl .lead{font-size:clamp(20px,2vw,23px);font-weight:500;line-height:1.45;max-width:36ch;margin-top:26px}
+.zbl .sub{font-size:20px;font-weight:500;max-width:44ch;margin-top:18px}
+.zbl .lbl{display:inline-block;border:3px solid var(--n);background:var(--l);padding:6px 10px;margin-bottom:22px}
+.zbl a{color:var(--n)}
+.zbl .btn,.zbl .btn2{display:inline-block;font-weight:700;font-size:18px;text-decoration:none;padding:16px 26px;border:4px solid var(--n);box-shadow:6px 6px 0 var(--n);transition:transform .12s,box-shadow .12s}
+.zbl .btn{background:var(--y)}.zbl .btn2{background:#fff}
+.zbl .btn:hover,.zbl .btn2:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--n)}
+.zbl .btn:focus-visible,.zbl .btn2:focus-visible{outline:4px solid var(--l);outline-offset:4px}
+.zbl .row{display:flex;flex-wrap:wrap;gap:18px 20px;margin-top:34px;align-items:center}
+/* hero */
+.zbl .hg{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.zbl .clock{display:flex;gap:0;margin-top:34px;border:4px solid var(--n);width:max-content;max-width:100%}
+.zbl .clock div{padding:12px 18px}.zbl .clock div+div{border-left:4px solid var(--n);background:var(--o)}
+.zbl .clock b{display:block;font-family:'ClashDisplay',sans-serif;font-size:34px;line-height:1}
+.zbl .clock span{font-size:15px;font-weight:600}
+.zbl .ph{position:relative;max-width:320px;margin:0 auto;border:5px solid var(--n);background:var(--n);box-shadow:14px 14px 0 var(--l)}
+.zbl .ph video{display:block;width:100%;height:auto}
+.zbl .stk{position:absolute;top:-18px;left:-18px;background:var(--y);border:3px solid var(--n);padding:6px 10px;transform:rotate(-4deg);z-index:2}
+/* why */
+.zbl .vs{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.zbl .card{border:4px solid var(--n);padding:28px;background:#fff}
+.zbl .card.on{box-shadow:10px 10px 0 var(--n)}
+.zbl .card p{margin-top:12px}
+.zbl .bar{height:22px;border:3px solid var(--n);margin-top:22px;background:#fff;position:relative}
+.zbl .bar i{position:absolute;inset:0 auto 0 0;background:var(--l)}
+.zbl .bar.short i{width:8%}.zbl .bar.long i{width:100%;background:var(--y)}
+.zbl .scale{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-top:6px}
+.zbl .me{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;margin-top:48px;max-width:860px}
+.zbl .me img{width:84px;height:84px;object-fit:cover;border:4px solid var(--n)}
+.zbl .me blockquote{font-size:22px;font-weight:500;line-height:1.45}
+.zbl .me .px{display:block;margin-bottom:8px}
+/* impact */
+.zbl .ig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.zbl .big{font-family:'ClashDisplay',sans-serif;font-size:clamp(90px,13vw,170px);line-height:.85}
+.zbl .week{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:48px}
+.zbl .day{border:3px solid var(--n);padding:10px;display:flex;flex-direction:column;gap:6px}
+.zbl .day .px{font-size:12px;margin-bottom:4px}
+.zbl .chip{font-size:14px;font-weight:700;line-height:1.2;padding:6px 7px;border:2px solid var(--n)}
+.zbl .c1{background:var(--y)}.zbl .c2{background:var(--l)}.zbl .c3{background:var(--o)}.zbl .c4{background:#fff}
+.zbl .later{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px;font-weight:600}
+.zbl .later b{font-family:'ClashDisplay',sans-serif;font-size:20px;text-transform:uppercase}
+/* made */
+.zbl .made{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:48px}
+.zbl .t{grid-column:span 4;border:4px solid var(--n);padding:20px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.zbl .t.wide{grid-column:span 8}
+.zbl .t .px{align-self:flex-start;border:3px solid var(--n);padding:4px 8px;background:var(--y)}
+.zbl .t p{font-size:17px}
+.zbl .t .vid{border:4px solid var(--n);max-width:230px;align-self:center}
+.zbl .t .vid video{display:block;width:100%}
+.zbl .strip{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.zbl .strip img{flex:0 0 250px;width:250px;height:auto;border:3px solid var(--n);scroll-snap-align:start}
+.zbl .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.zbl .pair img{width:100%;height:auto;border:3px solid var(--n)}
+.zbl .scr{height:300px;overflow:hidden;border:3px solid var(--n)}
+.zbl .scr img{width:100%;height:auto;display:block}
+.zbl .thr{display:flex;flex-direction:column;gap:10px}
+.zbl .thr p{border:3px solid var(--n);border-radius:18px;padding:12px 14px;font-size:16px;background:var(--o)}
+.zbl .t.opt{border-style:dashed;grid-column:span 12;display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:center}
+.zbl .t.opt .px{background:var(--l)}
+.zbl .t.opt img{width:100%;height:auto;border:3px solid var(--n)}
+/* steps */
+.zbl .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;counter-reset:s}
+.zbl .steps li{border:4px solid var(--n);padding:26px;position:relative}
+.zbl .steps li::before{counter-increment:s;content:counter(s);font-family:'ClashDisplay',sans-serif;font-size:64px;line-height:1;display:block;margin-bottom:14px}
+.zbl .steps li:nth-child(2){background:var(--y)}
+.zbl .steps p{margin-top:10px;font-size:17px}
+.zbl .note{margin-top:28px;font-weight:700}
+/* proof */
+.zbl .q{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.zbl .q figure{border:4px solid var(--n);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.zbl .q figure:nth-child(2){background:var(--l)}
+.zbl .q blockquote{font-size:18px;font-weight:500}
+.zbl .q figcaption b{display:block}.zbl .q figcaption span{font-size:15px}
+/* buy */
+.zbl .buy{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.zbl .pc{background:var(--n);color:#fff;border:4px solid var(--n);box-shadow:14px 14px 0 var(--l);padding:36px}
+.zbl .pc h3{color:var(--y);font-size:34px}
+.zbl .pc .pr{display:flex;align-items:baseline;gap:12px;margin:16px 0 22px}
+.zbl .pc .pr b{font-family:'ClashDisplay',sans-serif;font-size:76px;line-height:1;color:#fff}
+.zbl .pc ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:30px}
+.zbl .pc li{padding-left:28px;position:relative;font-size:17px}
+.zbl .pc li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;background:var(--y)}
+.zbl .pc .btn{box-shadow:6px 6px 0 var(--l);border-color:var(--y)}
+.zbl .alts{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.zbl .alts a{font-weight:700;text-underline-offset:4px}
+/* faq */
+.zbl .faq{margin-top:40px;max-width:860px}
+.zbl details{border:3px solid var(--n);margin-bottom:-3px}
+.zbl summary{cursor:pointer;list-style:none;padding:20px 56px 20px 22px;font-weight:700;font-size:19px;position:relative}
+.zbl summary::-webkit-details-marker{display:none}
+.zbl summary::after{content:"+";position:absolute;right:22px;top:14px;font-family:'ClashDisplay',sans-serif;font-size:30px}
+.zbl details[open] summary{background:var(--y)}
+.zbl details[open] summary::after{content:"–"}
+.zbl details p{padding:4px 22px 22px;font-size:18px}
+@media (max-width:900px){.zbl section{padding:72px 0}.zbl .hg,.zbl .ig,.zbl .buy,.zbl .vs{grid-template-columns:1fr;gap:40px}.zbl .t,.zbl .t.wide{grid-column:span 12}.zbl .t.opt{grid-template-columns:1fr}.zbl .steps,.zbl .q{grid-template-columns:1fr}.zbl .week{grid-template-columns:repeat(2,1fr)}.zbl .day{min-height:0}.zbl .day:last-child{grid-column:span 2}}
+@media (prefers-reduced-motion:reduce){.zbl .btn,.zbl .btn2{transition:none}}
+</style>
+<div class="zbl">
+
+<section class="hero"><div class="w hg">
+<div>
+<span class="px lbl">Boss Level</span>
+<h1>Film once.<br>Get <mark>found.</mark></h1>
+<p class="lead">Ten minutes of you talking becomes a week of content in your voice. Reels first, then a carousel, a blog post, an email, pins and Threads. The YouTube edit whenever you want it.</p>
+<div class="clock"><div><b>10 min</b><span>to your first Reel</span></div><div><b>30 min</b><span>to the whole week</span></div></div>
+<div class="row"><a class="btn" href="#zbl-buy">Get Boss Level · $297</a><a class="btn2" href="#zbl-demo">Watch it run</a></div>
+</div>
+<div id="zbl-demo"><div class="ph"><span class="px stk">74 seconds</span><video src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@b6863da/media/demo/content-engine-demo.mp4" poster="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@b6863da/media/demo/content-engine-demo-poster.jpg" controls playsinline preload="metadata" aria-label="Demo: one raw video run through the Content Engine, start to finish"></video></div></div>
+</div></section>
+
+<section><div class="w">
+<span class="px lbl">The why</span>
+<h2>Posts fade.<br>Answers <mark>stay.</mark></h2>
+<p class="sub">Social shows your post to people who already follow you, for a day or two. Search shows your answer to people already looking for what you do, for months and years. The engine builds every piece around the question your people type.</p>
+<div class="vs">
+<div class="card"><h3>A post</h3><p>Seen by your followers, then gone. Tomorrow you need another one.</p><div class="bar short"><i></i></div><div class="scale"><span>Day 1</span><span>Day 3</span></div></div>
+<div class="card on"><h3>An answer</h3><p>Found by people who are ready to book, long after you filmed it.</p><div class="bar long"><i></i></div><div class="scale"><span>Day 1</span><span>Year 2 and counting</span></div></div>
+</div>
+<div class="me"><img src="https://assets.cdn.filesafe.space/YohTKZoMltZ1hb0a3TBT/media/69d39c9384c045c2748f98da.jpg" alt="Zoë Condon" width="84" height="84" loading="lazy"><div><span class="px">Player One · Zoë</span><blockquote>I built this for my own channel first, because I wanted one morning of filming to keep working for me long after I'd posted it.</blockquote></div></div>
+</div></section>
+
+<section><div class="w">
+<div class="ig">
+<div><span class="px lbl">The impact</span><h2>Ten minutes in.<br>A week <mark>out.</mark></h2><p class="sub">Sixteen posts from one video, paced so the quick pieces go out while it's fresh and the slow ones keep working.</p></div>
+<div><div class="big">+441%</div><p class="sub">How much more often Google shows my site since every video started feeding my blog, pins and pages as well as social.</p></div>
+</div>
+<div class="week" role="list" aria-label="A week of posts from one video">
+<div class="day" role="listitem"><span class="px">Day 1</span><span class="chip c1">Reel 1</span><span class="chip c3">Blog post</span><span class="chip c3">Email</span><span class="chip c4">Threads</span></div>
+<div class="day" role="listitem"><span class="px">Day 2</span><span class="chip c4">Threads</span></div>
+<div class="day" role="listitem"><span class="px">Day 3</span><span class="chip c1">Reel 2</span><span class="chip c4">Threads</span></div>
+<div class="day" role="listitem"><span class="px">Day 4</span><span class="chip c2">Carousel</span></div>
+<div class="day" role="listitem"><span class="px">Day 5</span><span class="chip c1">Reel 3</span><span class="chip c4">Threads</span></div>
+<div class="day" role="listitem"><span class="px">Day 6</span><span class="chip c4">Threads</span></div>
+<div class="day" role="listitem"><span class="px">Day 7</span><span class="chip c1">60-sec story</span><span class="chip c4">Threads</span></div>
+</div>
+<div class="later"><span><b>Week 2</b> Pin 1</span><span><b>Week 3</b> Pin 2</span><span><b>Then</b> the blog and pins keep getting found</span></div>
+</div></section>
+
+<section><div class="w">
+<span class="px lbl">What you get</span>
+<h2>Every piece.<br>In your <mark>voice.</mark></h2>
+<p class="sub">This is Video 01 from my own channel, run through the engine. Every image here is what Claude made from it.</p>
+<div class="made">
+<div class="t"><span class="px">4 Reels</span><div class="vid"><video src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@2e2881b/media/ce-proof-zlm.mp4" poster="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@2e2881b/media/ce-proof-zlm.jpg" autoplay muted loop playsinline preload="metadata" aria-label="One of the Reels, with word-by-word captions"></video></div><p>Three short Reels and a 60-second story from your strongest moments, captioned word by word in your fonts. Ready for Instagram, YouTube Shorts and TikTok.</p></div>
+<div class="t wide"><span class="px">8-slide carousel</span><div class="strip" tabindex="0" aria-label="The eight carousel slides, scroll sideways"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-1.jpg" alt="Slide 1: Stop posting daily" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-2.jpg" alt="Slide 2: Your last ten clients" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-3.jpg" alt="Slide 3: Not one from a post" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-4.jpg" alt="Slide 4: Home is your website" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-5.jpg" alt="Slide 5: Found is Google" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-6.jpg" alt="Slide 6: Seen is one channel" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-7.jpg" alt="Slide 7: You have permission" width="540" height="675" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/slide-8.jpg" alt="Slide 8: Where to start" width="540" height="675" loading="lazy"></div><p>Built around the question people search, ending on your next step. Add your own photos and it uses them first. No photos? It picks the best frames of you from the video.</p></div>
+<div class="t"><span class="px">Blog post</span><div class="scr"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/blog.jpg" alt="The blog post on a phone" width="390" height="3743" loading="lazy"></div><p>A companion piece, never a transcript. The answer comes first, with FAQs Google and AI tools can lift.</p></div>
+<div class="t"><span class="px">Email</span><div class="scr"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/email.jpg" alt="The weekly email" width="640" height="1627" loading="lazy"></div><p>Your weekly email, with a practical ten-minute tip and a button to your new post.</p></div>
+<div class="t"><span class="px">2 pins</span><div class="pair"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/pin-1.jpg" alt="Pin: Stop posting daily" width="500" height="750" loading="lazy"><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/pin-2.jpg" alt="Pin: Your last ten clients" width="500" height="750" loading="lazy"></div><p>Built for search. Each one links back to your blog.</p></div>
+<div class="t wide"><span class="px">6 Threads posts</span><div class="thr"><p>I got sick of the Instagram algorithm ruining my day, so I made my first YouTube video.</p><p>Unpopular opinion: your website is a better salesperson than your feed.</p></div><p>Short, bold and in your own words, pulled from what you said on camera. Four more across the fortnight.</p></div>
+<div class="t"><span class="px">Ready to Post</span><p style="font-size:19px;font-weight:600">One folder with every file, caption, day and time.</p><p>Claude walks you through scheduling on the platforms you already use.</p></div>
+<div class="t opt"><div><span class="px">When you want it</span><h3 style="margin-top:16px">The YouTube video</h3><p style="margin-top:12px">Say yes in the plan and you get the full edit with your retakes gone, chapters, callouts and clean sound, two thumbnails to test, and upload copy built for search. Not this week? Come back for it any time.</p></div><img src="https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/yt-2.jpg" alt="A frame from the YouTube edit, with a chapter callout" width="720" height="405" loading="lazy"></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<span class="px lbl">How it works</span>
+<h2>Three <mark>steps.</mark></h2>
+<ol class="steps">
+<li><h3>Drop in your video</h3><p>Five to ten minutes of you talking to camera, plus any photos you want on the carousel. Not sure what to say? <a href="/40-minute-month">Draw four questions in the 40-Minute Month</a>.</p></li>
+<li><h3>Say yes as it goes</h3><p>Four check-ins: the plan, the cut, the words, go live. Change anything in your own words before it moves on.</p></li>
+<li><h3>Post the week</h3><p>Everything lands in your Ready to Post folder in your brand, with the day and time for each piece.</p></li>
+</ol>
+<p class="note">Nothing goes public without your yes.</p>
+</div></section>
+
+<section><div class="w">
+<span class="px lbl">From the first users</span>
+<h2>Real people.<br>Real <mark>content.</mark></h2>
+<div class="q">
+<figure><blockquote>“I put in a long video of our little chapel and it created me a 28-second reel. It’s branded, it’s ready to post, and there’s a caption written underneath. I didn’t write any of that copy. It just did it in my brand voice.”</blockquote><figcaption><b>Kate Kirkpatrick</b><span>Wirreanda Farm</span></figcaption></figure>
+<figure><blockquote>“I’ve got a lot of warm clients, but my communication out wasn’t consistent. This tool really gets me unstuck from that content block. It remembers everything from setup, so I won’t have to go over that again.”</blockquote><figcaption><b>Natalie</b><span>MyStrongMe</span></figcaption></figure>
+<figure><blockquote>“Zoë is a clever bunny. I watched three business owners go from ‘what’s a plugin?’ to finished, on-brand content in one session. It doesn’t do 100% of the work, but it does the 80% that used to eat my whole day.”</blockquote><figcaption><b>Rachel McKay</b><span>Build With Rach</span></figcaption></figure>
+</div>
+</div></section>
+
+<section id="zbl-buy"><div class="w buy">
+<div><span class="px lbl">Continue?</span><h2>Talk once.<br>Get found for <mark>years.</mark></h2><p class="sub">One payment, yours to keep. Every update comes straight to your inbox.</p>
+<div class="alts"><a href="/content-engine">Not ready yet? Start with the free Starter</a><a href="/content-engine-courses">Running lessons, webinars or a podcast? See Content Engine for Courses</a></div></div>
+<div class="pc"><span class="px">Content Engine</span><h3>Boss Level</h3><div class="pr"><b>$297</b><span>one payment</span></div>
+<ul><li>The full Content Engine plugin for Claude, the Starter included</li><li>Reels, a carousel, a blog post, an email, pins and Threads from every video</li><li>Your own photos on the carousel</li><li>The YouTube edit, thumbnails and upload copy whenever you want them</li><li>A Ready to Post folder and scheduling walkthroughs for your platforms</li><li>Every update, straight to your inbox</li></ul>
+<a class="btn" href="https://link.tekmatix.com/payment-link/6adef71b00921ddbe8edf2bb">Get Boss Level</a></div>
+</div></section>
+
+<section><div class="w">
+<span class="px lbl">Questions</span>
+<h2>Short <mark>answers.</mark></h2>
+<div class="faq">
+<details><summary>Do I have to make a YouTube video?</summary><p>No. The engine makes your Reels and carousel first, then the blog post, email, pins and Threads. It asks if you want the YouTube edit too. Say not this week and it waits, and you can come back for it any time.</p></details>
+<details><summary>Can I use my own photos?</summary><p>Yes. Drop your photos into your Content Engine folder or attach them in the chat, straight from your phone. The carousel uses them first, and picks the best frames of you from the video for anything left over.</p></details>
+<details><summary>What do I get for $297?</summary><p>The full Content Engine plugin for Claude. From every video you film, it makes four Reels (one a 60-second story), an Instagram carousel using your own photos if you add them, a blog post, an email, two Pinterest pins and six Threads posts, plus a Ready to Post folder with every post planned. Say yes and it makes the YouTube edit too, with two thumbnails and the upload copy. Everything in the free Starter is included, and every update comes to your inbox.</p></details>
+<details><summary>How long does a run take?</summary><p>From a seven-minute video, your first Reel is ready in about ten minutes and the whole week in about 30. The YouTube edit is optional and adds 5 to 7 minutes per finished minute. Claude tells you up front and works while you get on with your day, stopping only for your four check-ins.</p></details>
+<details><summary>Do I have to post everything?</summary><p>No. Use the pieces that fit your week. Plenty of people film, keep the video to themselves and post the written content: the blog post, the email, the carousel and the Threads posts.</p></details>
+<details><summary>Is it a subscription?</summary><p>No. Boss Level is one payment. You'll also need your own paid Claude plan (Pro or above), because the editing runs in Claude's own workspace.</p></details>
+<details><summary>Does it post for me?</summary><p>No, and that's on purpose. Everything lands in your Ready to Post folder with a day, a time and the captions, and Claude walks you through scheduling it on your platforms. Nothing goes public without your yes.</p></details>
+<details><summary>Is the content built for SEO?</summary><p>Yes. Every video starts with the question your people actually search. The blog post with its FAQs, the pins, the carousel cover and the captions are all built around that one phrase, so you get found on Google, Pinterest and in AI answers.</p></details>
+<details><summary>Will it sound like me?</summary><p>Yes. Your Brand Card holds your colours, fonts and the way you talk. Every line is checked against it, and you approve the angle before anything gets written.</p></details>
+<details><summary>I already have the Starter. What happens?</summary><p>Remove the Starter in Claude and add Boss Level. Your Brand Card carries straight over, so you can run your next video straight away.</p></details>
+</div>
+</div></section>
+
+</div>
+
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I have to make a YouTube video?", "acceptedAnswer": {"@type": "Answer", "text": "No. The engine makes your Reels and carousel first, then the blog post, email, pins and Threads. It asks if you want the YouTube edit too. Say not this week and it waits, and you can come back for it any time."}}, {"@type": "Question", "name": "Can I use my own photos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Drop your photos into your Content Engine folder or attach them in the chat, straight from your phone. The carousel uses them first, and picks the best frames of you from the video for anything left over."}}, {"@type": "Question", "name": "What do I get for $297?", "acceptedAnswer": {"@type": "Answer", "text": "The full Content Engine plugin for Claude. From every video you film, it makes four Reels (one a 60-second story), an Instagram carousel using your own photos if you add them, a blog post, an email, two Pinterest pins and six Threads posts, plus a Ready to Post folder with every post planned. Say yes and it makes the YouTube edit too, with two thumbnails and the upload copy. Everything in the free Starter is included, and every update comes to your inbox."}}, {"@type": "Question", "name": "How long does a run take?", "acceptedAnswer": {"@type": "Answer", "text": "From a seven-minute video, your first Reel is ready in about ten minutes and the whole week in about 30. The YouTube edit is optional and adds 5 to 7 minutes per finished minute. Claude tells you up front and works while you get on with your day, stopping only for your four check-ins."}}, {"@type": "Question", "name": "Do I have to post everything?", "acceptedAnswer": {"@type": "Answer", "text": "No. Use the pieces that fit your week. Plenty of people film, keep the video to themselves and post the written content: the blog post, the email, the carousel and the Threads posts."}}, {"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Boss Level is one payment. You'll also need your own paid Claude plan (Pro or above), because the editing runs in Claude's own workspace."}}, {"@type": "Question", "name": "Does it post for me?", "acceptedAnswer": {"@type": "Answer", "text": "No, and that's on purpose. Everything lands in your Ready to Post folder with a day, a time and the captions, and Claude walks you through scheduling it on your platforms. Nothing goes public without your yes."}}, {"@type": "Question", "name": "Is the content built for SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every video starts with the question your people actually search. The blog post with its FAQs, the pins, the carousel cover and the captions are all built around that one phrase, so you get found on Google, Pinterest and in AI answers."}}, {"@type": "Question", "name": "Will it sound like me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your Brand Card holds your colours, fonts and the way you talk. Every line is checked against it, and you approve the angle before anything gets written."}}, {"@type": "Question", "name": "I already have the Starter. What happens?", "acceptedAnswer": {"@type": "Answer", "text": "Remove the Starter in Claude and add Boss Level. Your Brand Card carries straight over, so you can run your next video straight away."}}]}, {"@context": "https://schema.org", "@type": "Product", "name": "Content Engine Boss Level", "description": "A Claude plugin that turns one ten-minute video into Reels, an Instagram carousel, a blog post, an email, Pinterest pins and Threads posts in your brand and voice, with the YouTube edit whenever you want it.", "brand": {"@type": "Brand", "name": "Z List Media"}, "image": "https://cdn.jsdelivr.net/gh/zlistmedia/content-engine@ee10019/media/fw/thumb-a.jpg", "offers": {"@type": "Offer", "price": "297", "priceCurrency": "AUD", "availability": "https://schema.org/InStock", "url": "https://zlistmedia.com.au/content-engine-full-week"}}]</script>
