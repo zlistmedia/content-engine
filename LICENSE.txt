@@ -8,7 +8,7 @@ terms below.
 
 ## What you can do
 
-- Use it in Claude for your own business, to make content for that business.
+- Use it in Claude for your own business, and to make content for your clients' businesses.
 - Use, post, sell and own everything it makes for you. Your videos, captions, posts and emails are
   yours.
 - Keep a copy for your own backup.
@@ -16,8 +16,8 @@ terms below.
 ## What you can't do
 
 - Share, copy, upload, post or give the plugin or any part of it to anyone else, free or paid.
-- Resell it, sublicense it, or use it to deliver a content service to clients, unless Z List Media
-  has agreed to that in writing.
+- Resell it, sublicense it, or install it for clients to run themselves. Each business that runs
+  the plugin needs its own copy.
 - Copy its instructions, prompts, methods or scripts into another tool, plugin, course, template or
   product, or use them to build something that competes with it.
 - Ask Claude or any other AI to extract, rewrite or reproduce the plugin's instructions or code so
